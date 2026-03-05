@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>✨TODO-приложение</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header class="app-header">
+            <h1><i class="fas fa-check-circle"></i> Todo - приложение</h1>
+
+        </header>
+        
+        <div class="input-section">
+            <input 
+                type="text" 
+                id="taskInput" 
+                placeholder="Добавьте задачу"
+                maxlength="250"
+            >
+            <button id="addTaskBtn">
+                <i class="fas fa-plus"></i> Добавить
+            </button>
+        </div>
+        
+        <div class="stats-cards">
+            <div class="stat-card" id="statAll">
+                <div class="stat-value" id="statAllCounter">0</div>  
+                <div class="stat-label">Всего задач</div>
+            </div>
+            <div class="stat-card" id="statActive">
+                <div class="stat-value" id="statActiveCounter">0</div> 
+                <div class="stat-label">Активные</div>
+            </div>
+            <div class="stat-card" id="statCompleted">
+                <div class="stat-value" id="statCompletedCounter">0</div>  
+                <div class="stat-label">Завершённые</div>
+            </div>
+        </div>
+        
+        <div class="tabs">
+            <div class="tab active" data-filter="all">
+                <i class="fas fa-list"></i> Все
+                <span class="counter" id="allCounter">0</span>
+            </div>
+            <div class="tab" data-filter="active">
+                <i class="fas fa-clock"></i> Активные
+                <span class="counter" id="activeCounter">0</span>
+            </div>
+            <div class="tab" data-filter="completed">
+                <i class="fas fa-check"></i> Завершенные
+                <span class="counter" id="completedCounter">0</span>
+            </div>
+        </div>
+        
+        <div class="controls">
+            <label class="select-all">
+                <input type="checkbox" id="selectAllCheckbox">
+                <span class="checkmark"></span>
+                <span class="select-all-text">Выбрать все на странице</span>
+            </label>
+            <button id="deleteSelectedBtn" class="delete-all-btn">
+                <i class="fas fa-trash-alt"></i> Удалить выбранные
+            </button>
+        </div>
+        
+        <div class="task-list" id="taskList">
+            <!-- Добавление задач -->
+        </div>
+        
+        <div class="empty-state" id="emptyState">
+            <i class="fas fa-clipboard-list"></i>
+            <p>Здесь пока пусто... <br> <span>Добавьте первую задачу!</span></p>
+        </div>
+        
+        <div class="pagination" id="pagination">
+            <!-- Пагинация -->
+        </div>
+        
+        <footer class="app-footer">
+            <p>✨TODO-приложение</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
